@@ -1,0 +1,22 @@
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Personal workspaces created from the template
+# (the template ships with sample data; real personal data should NOT be committed
+# to a fork of this repo unless you actively want to publicise your job hunt)
+workspace/
+my-workspace/
+applications-private/
