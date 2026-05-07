@@ -2,6 +2,8 @@
 
 > An end-to-end Claude Code skill pipeline that turns one master CV + an experience bank into tailored applications, semi-automatically. Built originally for a UK AI startup job hunt, open-sourced as a framework.
 
+English · [简体中文](README.zh.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-blueviolet)](https://docs.anthropic.com/claude/docs/claude-code)
 
